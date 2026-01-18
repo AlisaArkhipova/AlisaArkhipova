@@ -1,16 +1,25 @@
-## Hi there 👋
+# Привет! Я Алиса Архипова 👋
 
-<!--
-**AlisaArkhipova/AlisaArkhipova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Студентка РАНХиГС, 1 курс  
+💻 Изучаю программирование и аналитические инструменты  
 
-Here are some ideas to get you started:
+## О себе
+Я начинающий разработчик и аналитик данных. В рамках обучения осваиваю
+язык Python, основы SQL, работу с Git и GitHub, а также изучаю экономику,
+математику и управление.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Навыки и технологии
+- 🐍 Python (базовый уровень)
+- 🗄 SQL (основы работы с базами данных)
+- 🌱 Git / GitHub
+- 📄 Markdown
+- 📊 Основы экономики и математического анализа
+
+## Что изучаю сейчас
+- Python для анализа данных
+- SQL-запросы
+- Работа с репозиториями GitHub
+- Алгоритмическое мышление
+
+## Контакты
+- GitHub: https://github.com/AlisaArkhipova
